@@ -56,6 +56,7 @@
     "lint": "eslint lib example certification test",
     "lint-fix": "eslint lib example certification test --fix",
     "test": "node ./test/run",
+    "release": "release",
     "publish:cd": "yarn build && ./node_modules/.bin/publish"
   },
   "dependencies": {
