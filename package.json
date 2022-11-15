@@ -1,6 +1,6 @@
 {
   "name": "@banno/oidc-provider-v5",
-  "version": "5.14.0",
+  "version": "5.15.0",
   "description": "OpenID Provider (OP) implementation for Node.js OpenID Connect servers.",
   "keywords": [
     "auth",
@@ -81,8 +81,7 @@
     "supertest": "^3.3.0",
     "timekeeper": "^2.1.2"
   },
-  "resolutions": {
-  },
+  "resolutions": {},
   "engines": {
     "node": ">=8.9.0"
   },
