@@ -1,6 +1,6 @@
 {
-  "name": "@banno/oidc-provider",
-  "version": "5.9.0",
+  "name": "@banno/oidc-provider-v5",
+  "version": "5.10.0",
   "description": "OpenID Provider (OP) implementation for Node.js OpenID Connect servers.",
   "keywords": [
     "auth",
@@ -31,11 +31,15 @@
   ],
   "main": "lib/index.js",
   "scripts": {
+    "build": "npm ci",
+    "ci": "node ./test/ci",
     "coverage": "nyc node ./test/run",
     "heroku-postbuild": "npm install mongodb@^3.0.0",
     "lint": "eslint lib example test",
     "lint-fix": "eslint lib example test --fix",
-    "test": "node ./test/run"
+    "test": "node ./test/run",
+    "release": "release",
+    "publish:cd": "yarn build && ./node_modules/.bin/publish"
   },
   "dependencies": {
     "@koa/cors": "^2.2.2",
@@ -58,6 +62,7 @@
     "uuid": "^3.3.2"
   },
   "devDependencies": {
+    "@banno/js-release-tools": "^3.10.0",
     "@commitlint/cli": "^7.5.2",
     "@commitlint/config-conventional": "^7.1.2",
     "chai": "^4.2.0",
