@@ -1,6 +1,6 @@
 {
-  "name": "oidc-provider",
-  "version": "6.31.1",
+  "name": "@banno/oidc-provider-v6",
+  "version": "6.32.0",
   "description": "OAuth 2.0 Authorization Server implementation for Node.js with OpenID Connect",
   "keywords": [
     "auth",
@@ -41,13 +41,16 @@
   "main": "lib/index.js",
   "types": "types/index.d.ts",
   "scripts": {
+    "build": "npm install && npm ci",
     "ci": "node ./test/ci",
     "coverage": "nyc node ./test/run",
     "heroku-postbuild": "npm install mongodb@^3.0.0 openid-client@^4.0.0",
     "lint": "eslint lib example certification test",
     "lint-ts": "npx typescript@~3.6.0 --build types",
     "lint-fix": "eslint lib example certification test --fix",
-    "test": "node ./test/run"
+    "test": "node ./test/run",
+    "release": "release",
+    "publish:cd": "yarn build && ./node_modules/.bin/publish"
   },
   "dependencies": {
     "@koa/cors": "^3.1.0",
@@ -66,6 +69,7 @@
     "raw-body": "^2.4.1"
   },
   "devDependencies": {
+    "@banno/js-release-tools": "^3.10.0",
     "@hapi/hapi": "^20.0.0",
     "base64url": "^3.0.1",
     "chai": "^4.2.0",
