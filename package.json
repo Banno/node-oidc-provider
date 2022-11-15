@@ -37,7 +37,6 @@
     "heroku-postbuild": "npm install mongodb@^3.0.0",
     "lint": "eslint lib example test",
     "lint-fix": "eslint lib example test --fix",
-    "test": "node ./test/run",
     "release": "release",
     "publish:cd": "yarn build && ./node_modules/.bin/publish"
   },
